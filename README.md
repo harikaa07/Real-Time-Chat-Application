@@ -112,3 +112,14 @@ Developed as a group project as part of the Computer Networks coursework.
 ## License
 
 This project is available for educational and learning purposes.
+
+## 📸 Project Screenshots
+
+### 1. Main Chat Interface
+![Main Chat Interface](screenshots/03-chat-interface.png)
+
+### 2. Group Chat – Message Exchange
+![Group Chat](screenshots/01-group-chat.png)
+
+### 3. Server Terminal
+![Server Terminal](screenshots/02-server-terminal.png)
