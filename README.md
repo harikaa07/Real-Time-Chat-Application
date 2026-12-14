@@ -109,6 +109,11 @@ Through this project, we gained practical experience with:
 
 Developed as a group project as part of the Computer Networks coursework.
 
+## 👥 Team Members
+
+1. **Harika Kumma**
+2. **Eswar Pakkurthi**
+
 ## License
 
 This project is available for educational and learning purposes.
