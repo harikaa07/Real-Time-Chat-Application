@@ -116,10 +116,10 @@ This project is available for educational and learning purposes.
 ## 📸 Project Screenshots
 
 ### 1. Main Chat Interface
-![Main Chat Interface](screenshots/03-chat-interface.png)
+![Main Chat Interface](./03-chat-interface.png)
 
 ### 2. Group Chat – Message Exchange
-![Group Chat](screenshots/01-group-chat.png)
+![Group Chat](./01-group-chat.png)
 
 ### 3. Server Terminal
-![Server Terminal](screenshots/02-server-terminal.png)
+![Server Terminal](./02-server-terminal.png)
